@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-28T22:23:12 IST" name="Ecommerce QA Suite" finished-at="2026-11-28T22:23:22 IST" duration-ms="10035">
+    <groups>
+      <group name="ui">
+        <method signature="CheckoutUiTest.endToEndOrder()[pri:0, instance:com.nextuple.qa.tests.CheckoutUiTest@e056f20]" name="endToEndOrder" class="com.nextuple.qa.tests.CheckoutUiTest"/>
+        <method signature="LoginUiTest.invalidPassword()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" name="invalidPassword" class="com.nextuple.qa.tests.LoginUiTest"/>
+        <method signature="LoginUiTest.lockedUser()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" name="lockedUser" class="com.nextuple.qa.tests.LoginUiTest"/>
+        <method signature="LoginUiTest.validLogin()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" name="validLogin" class="com.nextuple.qa.tests.LoginUiTest"/>
+      </group> <!-- ui -->
+    </groups>
+    <test started-at="2026-11-28T22:23:12 IST" name="All Tests" finished-at="2026-11-28T22:23:22 IST" duration-ms="10035">
+      <class name="com.nextuple.qa.tests.LoginUiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:16 IST" name="setUp" finished-at="2026-11-28T22:23:18 IST" duration-ms="1547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidPassword()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:18 IST" name="invalidPassword" description="TC_UI_02 wrong password shows error" finished-at="2026-11-28T22:23:18 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:18 IST" name="tearDown" finished-at="2026-11-28T22:23:18 IST" duration-ms="94" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidPassword status=SUCCESS method=LoginUiTest.invalidPassword()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:18 IST" name="setUp" finished-at="2026-11-28T22:23:20 IST" duration-ms="1670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lockedUser()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:20 IST" name="lockedUser" description="TC_UI_03 locked user cannot login" finished-at="2026-11-28T22:23:20 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lockedUser -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:20 IST" name="tearDown" finished-at="2026-11-28T22:23:20 IST" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lockedUser status=SUCCESS method=LoginUiTest.lockedUser()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:20 IST" name="setUp" finished-at="2026-11-28T22:23:22 IST" duration-ms="1583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLogin()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:22 IST" name="validLogin" description="TC_UI_01 valid login shows product list" finished-at="2026-11-28T22:23:22 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854]" started-at="2026-11-28T22:23:22 IST" name="tearDown" finished-at="2026-11-28T22:23:22 IST" duration-ms="90" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=LoginUiTest.validLogin()[pri:0, instance:com.nextuple.qa.tests.LoginUiTest@4b0b0854] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.nextuple.qa.tests.LoginUiTest -->
+      <class name="com.nextuple.qa.tests.CheckoutUiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.nextuple.qa.tests.CheckoutUiTest@e056f20]" started-at="2026-11-28T22:23:12 IST" name="setUp" finished-at="2026-11-28T22:23:15 IST" duration-ms="2553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="endToEndOrder()[pri:0, instance:com.nextuple.qa.tests.CheckoutUiTest@e056f20]" started-at="2026-11-28T22:23:15 IST" name="endToEndOrder" description="TC_UI_04 end-to-end purchase of 2 items" finished-at="2026-11-28T22:23:16 IST" duration-ms="1738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endToEndOrder -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.nextuple.qa.tests.CheckoutUiTest@e056f20]" started-at="2026-11-28T22:23:16 IST" name="tearDown" finished-at="2026-11-28T22:23:16 IST" duration-ms="101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=endToEndOrder status=SUCCESS method=CheckoutUiTest.endToEndOrder()[pri:0, instance:com.nextuple.qa.tests.CheckoutUiTest@e056f20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.nextuple.qa.tests.CheckoutUiTest -->
+    </test> <!-- All Tests -->
+  </suite> <!-- Ecommerce QA Suite -->
+</testng-results>
