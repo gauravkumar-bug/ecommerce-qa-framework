@@ -18,3 +18,6 @@ GitHub's cloud runners, so they are excluded from CI.
 
 ## Live test report
 https://qareport292105194.z7.web.core.windows.net/
+
+## Project page
+https://qareport292105194.z7.web.core.windows.net/ (summary page, with the full report at /report.html)
